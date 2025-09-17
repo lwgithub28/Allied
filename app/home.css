@@ -1,0 +1,605 @@
+/* HOME BANNER */
+#home #banner {
+    background-image: url(./assests/Main\ Container.webp);
+    padding-top: 150px;
+    padding-bottom: 150px;
+}
+
+#home #banner .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--white);
+}
+
+#home #banner .content img {
+    width: 60px;
+}
+
+#home #banner .content .main-head {
+    font-size: 50px;
+    font-weight: 600;
+    padding-top: 20px;
+    color: var(--white);
+}
+
+#home #banner .content .common-btn button:hover {
+    background-color: var(--color-primary);
+    color: var(--white);
+}
+
+#home #banner .content .textdesc {
+    width: 60%;
+    font-size: 16px;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 10px;
+}
+
+
+/* YEARS */
+#years {
+    margin-top: -120px;
+}
+
+#years .years-inner {
+    background-color: var(--color-secondary);
+    width: fit-content;
+    color: var(--white);
+    width: 13%;
+    padding: 20px 10px;
+}
+
+#years .years-inner .number {
+    font-size: 50px;
+    font-weight: 600;
+}
+
+
+
+/* ALLIED ALLOY PRODUCTS */
+#allied-alloy-products {
+    padding-top: 100px;
+}
+
+#allied-alloy-products .small-head {
+    padding-bottom: 8px;
+}
+
+#allied-alloy-products .textdesc {
+    text-align: justify;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#allied-alloy-products .left {
+    padding-right: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 40px;
+}
+
+#allied-alloy-products .left .common-btn button:hover {
+    background-color: var(--color-primary);
+
+}
+
+/* PRODUCTS */
+#products {
+    text-align: center;
+    padding-top: 130px;
+    padding-bottom: 150px;
+}
+
+#products .main-head {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#products .slick-list {
+    padding-top: 40px;
+}
+
+#products .slick-slide {
+    padding: 0 12px;
+}
+
+#products .slick-slide .content {
+    text-align: left;
+    padding: 20px;
+}
+
+#products .slick-slide .box {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin-bottom: 30px;
+    height: 430px;
+}
+
+#products .slick-slide .box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+#products .slick-slide .box .content .title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+#products .slick-slide .box .content .desc {
+    color: #000;
+    font-size: 15px;
+    padding-top: 10px;
+    padding-bottom: 25px;
+}
+
+#products .slick-slide .box .content .common-btn button {
+    padding: 9px 28px;
+}
+
+#products .slick-dots {
+    bottom: -95px;
+}
+
+#products .slick-dots li button {
+    width: 30px;
+    height: 30px;
+}
+
+#products .slick-dots li button:before {
+    color: rgba(221, 26, 30, 0.3);
+    opacity: 1;
+    font-size: 19px;
+}
+
+#products .slick-dots li.slick-active button:before {
+    color: #DD1A1E;
+}
+
+/* PRIME */
+#prime {
+    background-color: var(--color-primary);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+#prime .prime-top {
+    padding-top: 10px;
+}
+
+#prime .main-head {
+    color: var(--white);
+    padding-top: 10px;
+}
+
+#prime .textdesc {
+    width: 70%;
+    color: var(--white);
+    padding-top: 12px;
+    margin: 0 auto;
+    font-weight: 200;
+}
+
+#prime .icon-box {
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+#prime .icon-box img {
+    width: 100%;
+    display: block;
+}
+
+#prime .icon-box .title {
+    background: #e30613;
+    color: #fff;
+    font-weight: bold;
+    padding: 12px;
+    font-family: var(--font-outfit);
+    font-size: 20px;
+    font-weight: 400;
+}
+
+#prime .icon-box .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: calc(100% - 44px);
+    /* keep title visible */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+#prime .icon-box .overlay-card {
+    background: #e30613eb;
+    color: #fff;
+    padding: 40px 15px;
+    width: 90%;
+    text-align: center;
+    line-height: 1.6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#prime .icon-box .overlay-card p {
+    font-size: 14px;
+}
+
+#prime .icon-box:hover .overlay {
+    opacity: 1;
+}
+
+#prime .prime-top .common-btn {
+    margin-top: 60px;
+}
+
+#prime .prime-top .common-btn button {
+    background-color: transparent;
+    border: 1px solid var(--white);
+    padding: 14px 58px;
+}
+
+#prime .prime-top .common-btn button:hover {
+    background-color: var(--white);
+    color: var(--black);
+}
+
+/* OUR EXPERT SERVICES */
+#our-expert-services {
+    padding-top: 100px;
+}
+
+#our-expert-services .left {
+    background-color: var(--color-secondary);
+    padding: 35px;
+}
+
+#our-expert-services .left .small-head {
+    color: var(--white);
+}
+
+#our-expert-services .left .main-head {
+    color: var(--white);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+#our-expert-services .left .textdesc {
+    color: var(--white);
+}
+
+#our-expert-services .left .common-btn button {
+    background-color: transparent;
+    border: 1px solid var(--white);
+    margin-top: 20px;
+}
+
+#our-expert-services .left .common-btn button:hover {
+    background-color: var(--white);
+    color: var(--color-secondary);
+}
+
+#our-expert-services .left img {
+    display: flex;
+    margin: 60px auto 0;
+}
+
+#our-expert-services .right {
+    padding-left: 25px;
+}
+
+#our-expert-services .right .boxes {
+    border: 1px solid #002b6d33;
+    padding: 25px 15px;
+}
+
+#our-expert-services .right .boxes a {
+    display: block;
+}
+
+#our-expert-services .right .boxes h4 {
+    font-size: 21px;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+#our-expert-services .right .boxes p {
+    font-size: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+#our-expert-services .right .boxes .icon {
+    background-color: var(--color-secondary);
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+#our-expert-services .right .boxes .icon svg {
+    fill: var(--white);
+}
+
+#our-expert-services .right .boxes.middle {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+#our-expert-services .right .boxes.last {
+    height: 220px;
+}
+
+/* FIELDWORK */
+#fieldwork {
+    padding-top: 100px;
+    text-align: center;
+}
+
+#fieldwork .small-head {
+    padding-bottom: 5px;
+}
+
+#fieldwork .box {
+    padding-top: 50px;
+}
+
+#fieldwork .box .image {
+    border: 1px solid rgba(0, 43, 109, .2);
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+#fieldwork .box .image img {
+    width: 50%;
+}
+
+#fieldwork .box h4 {
+    font-size: 20px;
+    color: var(--color-primary);
+    font-weight: 600;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+#fieldwork .box p {
+    font-size: 14px;
+}
+
+
+@media only screen and (max-width: 600px) {
+
+    #home {
+        #banner {
+            padding-top: 80px;
+
+            .content {
+                .main-head {
+                    text-align: center;
+                }
+
+                .textdesc {
+                    width: 100%;
+                }
+            }
+        }
+
+        #years {
+            margin-top: -80px;
+            padding-left: 15px;
+
+            .years-inner {
+                width: 50%;
+            }
+        }
+
+        #allied-alloy-products {
+            padding-left: 15px;
+            padding-right: 15px;
+            padding-top: 60px;
+
+            .left {
+                padding-right: 0px;
+                padding-left: 0;
+            }
+
+            img {
+                margin-top: 30px;
+            }
+        }
+
+        #products {
+            padding-top: 60px;
+            overflow: hidden;
+            padding-bottom: 80px;
+
+            .slick-dots {
+                bottom: -57px;
+                left: 0;
+            }
+        }
+
+        /* PRIME */
+        #prime {
+            padding: 60px 15px;
+        }
+
+        #prime .main-head {
+            font-size: 30px;
+        }
+
+        #prime .textdesc {
+            width: 100%;
+        }
+
+        #prime .prime-top {
+            padding-top: 40px;
+        }
+
+        #prime .icon-box {
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+
+        /* OUR EXPERT SERVICES */
+        #our-expert-services {
+            padding-top: 60px;
+        }
+
+        #our-expert-services .left {
+            padding-top: 60px;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        #our-expert-services .left img {
+            width: 60%;
+        }
+
+        #our-expert-services .right {
+            padding-top: 40px;
+            padding-left: 25px;
+            padding-right: 25px;
+        }
+
+        #our-expert-services .right .boxes.middle {
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+
+        #our-expert-services .right .boxes,
+        #our-expert-services .right .boxes.middle {
+            margin-bottom: 25px;
+        }
+
+        #our-expert-services .right .boxes.last {
+            height: auto;
+        }
+
+        /* FIELDWORK */
+        #fieldwork {
+            padding: 60px 15px 0 15px;
+        }
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+    #home #banner {
+        padding-top: 100px;
+    }
+
+    #home #banner .content {
+        text-align: center;
+    }
+
+    #home #banner .content .textdesc {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    /* YEARS */
+    #years {
+        margin-top: -65px;
+    }
+
+    #years .years-inner {
+        width: 40%;
+    }
+
+    /* ALLIED ALLOY PRODUCTS */
+    #allied-alloy-products {
+        padding-top: 80px;
+    }
+
+    #allied-alloy-products img {
+        width: 60%;
+        display: flex;
+        margin: 0 auto;
+        margin-top: 40px;
+    }
+
+    #allied-alloy-products .left {
+        text-align: center;
+        padding-right: 0px;
+
+    }
+
+    #allied-alloy-products .left .textdesc {
+        text-align: center;
+    }
+
+    /* PRODUCTS */
+    #products {
+        padding-top: 80px;
+        padding-bottom: 100px;
+        overflow: hidden;
+    }
+
+    #products .slick-slider {
+        padding: 0;
+    }
+
+    #products .slick-slide .box {
+        height: 500px;
+    }
+
+    /* PRIME */
+    #prime .textdesc {
+        width: 100%;
+    }
+
+    #prime .icon-box .title {
+        height: 90px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #prime .prime-top .common-btn button {
+        margin-top: 40px;
+    }
+
+    /* OUR EXPERT SERVICES */
+    #our-expert-services {
+        padding-top: 80px;
+    }
+
+    #our-expert-services .left {
+        text-align: center;
+        padding-top: 65px;
+    }
+
+    #our-expert-services .left img {
+        width: 60%;
+    }
+
+    #our-expert-services .right {
+        padding-left: 0;
+        padding-right: 0;
+        margin-top: 30px;
+    }
+
+    /* FIELDWORK */
+    #fieldwork {
+        padding-top: 80px;
+    }
+
+
+}

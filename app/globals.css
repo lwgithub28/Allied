@@ -1,0 +1,206 @@
+/* slick-carousel default styles */
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-dm-sans);
+}
+
+:root {
+  --color-primary: #002b6d;
+  --color-secondary: #dd1a1e;
+  --white: #fff;
+  --black: #000;
+}
+
+img {
+  height: initial;
+  width: 100%;
+}
+
+.bgimg {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+p {
+  font-family: var(--font-dm-sans);
+}
+
+ul {
+  li {
+    list-style: none;
+  }
+}
+
+
+a {
+  text-decoration: none;
+}
+
+p {
+  margin-bottom: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-outfit);
+  margin-bottom: 0;
+}
+
+h5.small-head {
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3rem;
+  color: var(--color-secondary);
+}
+
+.main-head {
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.textdesc {
+  font-size: 16px;
+
+}
+
+.common-btn button {
+  background-color: var(--color-secondary);
+  border: none;
+  padding: 11px 40px;
+  text-transform: capitalize;
+  font-size: 16px;
+  color: var(--white);
+  font-family: var(--font-outfit);
+  transition: background 0.4s ease, transform 0.4s ease, color 0.4s ease;
+}
+
+/* COMMON-BANNER */
+#common-banner {
+  padding-top: 140px;
+  padding-bottom: 140px;
+  text-align: center;
+}
+
+#common-banner h1,
+#common-banner p,
+#common-banner ul li {
+  color: var(--white);
+}
+
+#common-banner h1 {
+  font-size: 50px;
+  font-weight: 600;
+}
+
+#common-banner .textdesc {
+  width: 70%;
+  margin: 15px auto;
+}
+
+#common-banner .breadcrumb {
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 0;
+}
+
+#common-banner .breadcrumb li {
+  text-transform: capitalize;
+}
+
+#common-banner .breadcrumb li a {
+  color: var(--white);
+}
+
+#common-banner .breadcrumb .active {
+  color: var(--color-secondary);
+}
+
+/* CTA */
+#cta .container {
+  padding: 60px 30px;
+  margin-top: 100px;
+  text-align: center;
+}
+
+#cta .main-head,
+#cta .textdesc {
+  color: var(--white);
+}
+
+#cta .main-head {
+  font-size: 35px;
+}
+
+#cta .textdesc {
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+#cta .common-btn button {
+  background-color: var(--white);
+  color: var(--black);
+}
+
+#cta .common-btn button:hover {
+  background-color: var(--color-primary);
+  color: var(--white);
+}
+
+
+
+@media only screen and (max-width: 600px) {
+  .main-head {
+    font-size: 30px;
+  }
+
+  .mobile-space-remove {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* COMMON BANNER */
+  #common-banner {
+    padding: 80px 15px;
+  }
+
+  #common-banner h1 {
+    font-size: 40px;
+  }
+
+  #common-banner .textdesc {
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+  #common-banner {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+
+  #common-banner .textdesc {
+    width: 100%;
+  }
+
+  .mobile-space-remove {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .tablet-space-remove {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+}

@@ -1,0 +1,175 @@
+#clients {
+
+    /* BANNER */
+    #common-banner {
+        background-image: url(../assests/clients\ banner.webp);
+    }
+
+    /* OUR VALUED CLIENTS */
+    #our-valued-clients {
+        padding-top: 80px;
+        text-align: center;
+
+        .main-head {
+            padding-top: 8px;
+            padding-bottom: 8px;
+        }
+
+        .textdesc {
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .all-clients {
+            padding-top: 40px;
+
+            .client-box {
+                border: 1px solid #00000029;
+                padding: 15px;
+                height: 120px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 25px;
+
+                img {
+                    width: 85%;
+                }
+
+                .bilt,
+                .IIT_Kharagpur,
+                .jp,
+                .maruti-papers,
+                .Modienterprises,
+                .Modi-enterprises,
+                .AP,
+                .oswaloverseas {
+                    width: 30% !important;
+                }
+
+                .Birla-Sugar,
+                .BioCorn,
+                .DSCL,
+                .dwarikesh,
+                .harinagar,
+                .jktyre,
+                .KalpataruPowerTransmissionLimited,
+                .pamwitissues,
+                .punjabchemicals,
+                .RanaSugarsLimited,
+                .rosasugarworks,
+                .shakumbharisugar,
+                .shadilalenterprises,
+                .starpaper,
+                .italexvinylflooring,
+                .theoudhsugarmills,
+                .pragbosmi,
+                .UpperGangesSugarIndustriesLimited {
+                    width: 70% !important;
+                }
+
+                .specialsteellogo,
+                .theseksarlagroup {
+                    width: 80% !important;
+                }
+
+                .cimmco,
+                .DCMSHRIRAM,
+                .dhampur,
+                .duncangoenka,
+                .kmsugarmills,
+                .kci,
+                .KT_kinetics,
+                .lakshmisugarmills,
+                .mahaan,
+                .occl,
+                .piccadily,
+                .shreyans,
+                .triveni {
+                    width: 50% !important;
+                }
+
+                .foosterwheelar,
+                .sbecsugar,
+                .shantiboilers,
+                .simbhaolisugars,
+                .mahayogiorganics {
+                    width: 60% !important;
+                }
+
+                .Aditya_Birla_Grasim,
+                .ISGEC,
+                .metalwarecorporation,
+                .metalware-corporation,
+                .sarayaindustries,
+                .ACCLimitedlogo,
+                .saraswatisugarmills,
+                .Thyssenkrupp {
+                    width: 40% !important;
+                }
+
+                .lakshmi-sugar-mills,
+                .Nuchem-Limited {
+                    width: 45% !important;
+                }
+            }
+        }
+    }
+
+    #cta {
+        .container {
+            background-image: url(../assests/clients\ cta.webp);
+            margin-top: 80px;
+
+            .common-btn {
+                button {
+                    padding: 11px 50px;
+                    background-color: var(--color-secondary);
+                    color: var(--white)
+                }
+
+                button:hover {
+                    background-color: var(--white);
+                    color: var(--color-secondary)
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 600px) {
+
+    /* OUR VALUED CLIENTS  */
+    #clients #our-valued-clients {
+        padding-top: 60px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #clients #our-valued-clients .textdesc {
+        width: 100%;
+    }
+
+    /* CTA */
+    #clients #cta .container {
+        margin-top: 60px;
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+
+    /* OUR VALUED CLIENTS  */
+    #clients #our-valued-clients {
+        padding-top: 60px;
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    #clients #our-valued-clients .textdesc {
+        width: 100%;
+    }
+
+    #clients #our-valued-clients .all-clients .client-box img {
+        width: 65%;
+    }
+}

@@ -1,0 +1,274 @@
+#common-banner {
+    background-image: url(../assests/about-banner.webp);
+}
+
+/* BUILT ON LEGACY. POWERED BY INNOVATION */
+#powered-by-innovation {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+
+}
+
+#powered-by-innovation .top {
+    padding-top: 50px;
+}
+
+#powered-by-innovation .main-head {
+    padding-top: 6px;
+}
+
+#powered-by-innovation .textdesc {
+    line-height: 28px;
+}
+
+#powered-by-innovation img {
+    width: 100%;
+}
+
+#powered-by-innovation .right {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 20px;
+}
+
+#powered-by-innovation .right .common-btn button {
+    margin-top: 30px;
+}
+
+/* QUALITY. RELIABILITY. INTEGRITY. */
+#quality-reliability-integrity .main-head {
+    padding-top: 10px;
+}
+
+#quality-reliability-integrity .Commitment-box {
+    margin-top: 10px;
+}
+
+#quality-reliability-integrity .Commitment-box .box {
+    background-color: rgba(217, 217, 217, 0.2);
+    padding: 30px;
+}
+
+#quality-reliability-integrity .Commitment-box .left,
+#quality-reliability-integrity .Commitment-box .right {
+    margin-top: 30px;
+}
+
+#quality-reliability-integrity .Commitment-box .box h4 {
+    color: var(--color-primary);
+    font-size: 22px;
+    font-weight: 600;
+    padding-bottom: 13px;
+}
+
+#quality-reliability-integrity .Commitment-box .box .textdesc {
+    line-height: 26px;
+}
+
+/* BUILT DIFFERENT  */
+#built-different {
+    padding-top: 100px;
+}
+
+#built-different .main-head {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#built-different .icon-list {
+    display: flex;
+    width: 100%;
+    padding-top: 40px;
+}
+
+#built-different .icon-list .icon {
+    width: 10%
+}
+
+#built-different .icon-list .icon .icon-inner {
+    background-color: var(--color-primary);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#built-different .icon-list .icon .icon-inner svg {
+    color: var(--white);
+    font-size: 22px;
+    fill: #fff;
+}
+
+#built-different .icon-list .content {
+    width: 90%;
+}
+
+#built-different .icon-list .content h4 {
+    color: var(--color-primary);
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 6px;
+}
+
+/* MISSION & VISION */
+#mission-vision {
+    background-color: var(--color-primary);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    margin-top: 100px;
+    text-align: center;
+}
+
+#mission-vision .main-head {
+    color: var(--white);
+    padding-top: 8px;
+}
+
+#mission-vision .box {
+    background-color: var(--white);
+    padding: 10px;
+}
+
+#mission-vision .box .content {
+    text-align: left;
+    padding: 25px 15px 15px 15px;
+}
+
+#mission-vision .box .content h4 {
+    padding-bottom: 10px;
+    color: var(--color-primary);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#mission-vision .top {
+    padding-top: 50px;
+}
+
+#mission-vision .right img {
+    padding-top: 0px;
+}
+
+#mission-vision .left {
+    padding-right: 20px;
+}
+
+#mission-vision .right {
+    padding-left: 20px;
+}
+
+/* WHY ALLIED ALLOY? */
+#why-allied-alloy {
+    padding-top: 100px;
+}
+
+#why-allied-alloy .main-head {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 37px;
+}
+
+#why-allied-alloy .left img {
+    margin-top: 30px;
+}
+
+#why-allied-alloy .right {
+    padding-top: 80px;
+}
+
+#why-allied-alloy .right .box {
+    height: 160px;
+}
+
+#why-allied-alloy .right .box h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-primary);
+    padding-bottom: 8px;
+}
+
+#why-allied-alloy .right .box p {
+    font-size: 15px;
+}
+
+@media only screen and (max-width: 600px) {
+
+    /* BUILT ON LEGACY. POWERED BY INNOVATION */
+    #powered-by-innovation {
+        padding: 80px 15px 50px 15px;
+    }
+
+    #powered-by-innovation .top {
+        padding-top: 30px;
+    }
+
+    #powered-by-innovation .right {
+        padding-left: 0px;
+        padding-top: 30px;
+        text-align: center;
+    }
+
+    /* QUALITY. RELIABILITY. INTEGRITY. */
+    #quality-reliability-integrity {
+        padding-left: 15px;
+        padding-right: 15px;
+        text-align: center;
+    }
+
+    /* BUILT DIFFERENT  */
+    #built-different {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #built-different .icon-list .content {
+        padding-left: 20px;
+    }
+
+    #built-different img {
+        margin-top: 40px;
+    }
+
+    /* MISSION & VISION */
+    #mission-vision {
+        margin-top: 80px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #mission-vision .left {
+        padding-right: 0px;
+    }
+
+    #mission-vision .right {
+        padding-left: 0px;
+        margin-top: 30px;
+    }
+
+    /* WHY ALLIED ALLOY? */
+    #why-allied-alloy {
+        padding: 60px 15px 0 15px;
+    }
+
+    #why-allied-alloy .right {
+        padding-top: 50px;
+    }
+
+    #why-allied-alloy .right .container {
+        margin-left: 0;
+        margin-right: 0;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #why-allied-alloy .right .box {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+}

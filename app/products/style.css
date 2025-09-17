@@ -1,0 +1,185 @@
+#products-page #common-banner {
+    background-image: url(../assests/products-banner.webp);
+}
+
+/* ALL PRODUCTS */
+#all-products {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+#all-products .top {
+    padding-top: 30px;
+}
+
+#all-products .main-head {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#all-products .product-box {
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    height: 450px;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+#all-products .product-box .content {
+    padding: 25px;
+    text-align: left;
+}
+
+#all-products .product-box img {
+    height: 220px;
+    object-fit: cover;
+}
+
+#all-products .product-box .content h3 {
+    font-size: 21px;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+#all-products .product-box .content .textdesc {
+    font-size: 15px;
+    padding-top: 13px;
+    padding-bottom: 20px;
+}
+
+#all-products .product-box .content .common-btn button {
+    padding: 10px 28px;
+    position: absolute;
+    bottom: 25px;
+}
+
+#all-products .textdesc {
+    padding-bottom: 9px;
+}
+
+#all-products .product-box .content .common-btn button:hover {
+    background-color: var(--color-primary);
+}
+
+#all-products .product-box .content .common-btn button svg {
+    margin-left: 8px;
+    margin-top: -3px;
+    font-size: 17px;
+}
+
+
+/* KEY ADVANTAGES */
+#key-advantages {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: var(--color-primary);
+}
+
+#key-advantages .left {
+    padding-right: 30px;
+}
+
+#key-advantages .left .common-btn button:hover {
+    background-color: var(--white);
+    color: var(--color-primary);
+}
+
+#key-advantages .left .main-head {
+    color: var(--white);
+    padding-top: 13px;
+    padding-bottom: 13px;
+}
+
+#key-advantages .left .textdesc {
+    color: var(--white);
+}
+
+#key-advantages .left .all-icon-list {
+    padding-top: 30px;
+}
+
+#key-advantages .left .all-icon-list .icon-list {
+    padding-bottom: 25px;
+}
+
+#key-advantages .left .all-icon-list .icon-list h4 {
+    color: var(--color-secondary);
+    font-weight: 500;
+    font-size: 20px;
+}
+
+#key-advantages .left .all-icon-list .icon-list p {
+    color: var(--white);
+    font-size: 15px;
+    padding-top: 6px;
+}
+
+/* HELP YOU  */
+#help-you .container {
+    background-image: url(../assests/products-cta.webp);
+    padding-right: 80px;
+}
+
+
+@media only screen and (max-width: 600px) {
+
+    /* ALL PRODUCTS */
+    #all-products {
+        padding: 60px 15px 80px;
+    }
+
+    #all-products .top {
+        padding-top: 0px;
+    }
+
+    #all-products .product-box {
+        margin-top: 30px;
+        margin-bottom: 0;
+    }
+
+    #all-products .product-box {
+        height: auto;
+    }
+
+    #all-products .product-box .content .common-btn button {
+        position: static;
+    }
+
+    /* KEY ADVANTAGES  */
+    #key-advantages {
+        padding-left: 15px;
+        padding-right: 15px;
+        text-align: center;
+    }
+
+    #key-advantages .left {
+        padding-right: 0px;
+    }
+
+    #key-advantages img {
+        margin-top: 30px;
+    }
+
+    /* HELP YOU  */
+    #help-you .container {
+        padding-right: 30px;
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+
+    /* ALL PRODUCTS */
+    #all-products .top .left {
+        padding-right: 15px;
+    }
+
+    #all-products .top .right {
+        padding-left: 15px;
+    }
+
+    /* KEY ADVANTAGES */
+    #key-advantages img {
+        margin-top: 30px;
+        width: 60%;
+    }
+}

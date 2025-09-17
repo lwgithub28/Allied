@@ -1,0 +1,347 @@
+#resources {
+    #common-banner {
+        background-image: url(../assests/resources-banner.webp);
+    }
+
+    /* DOCUMENTATION */
+    #documentation {
+        padding-top: 80px;
+        padding-bottom: 80px;
+        text-align: center;
+
+        .main-head {
+            padding-top: 8px;
+            padding-bottom: 8px;
+        }
+
+        .textdesc {
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .top {
+            padding-top: 40px;
+        }
+
+        .box {
+            box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2);
+
+            .box-img {
+                padding-top: 120px;
+                padding-bottom: 120px;
+
+                img {
+                    width: 80px;
+                }
+            }
+
+            .content {
+                padding: 20px;
+                padding-bottom: 40px;
+
+                h4 {
+                    color: var(--color-primary);
+                    font-size: 22px;
+                    font-weight: 600;
+                    padding-bottom: 20px;
+                    padding-top: 10px;
+                }
+
+                .common-btn button:hover {
+                    background-color: var(--color-primary);
+                }
+            }
+        }
+
+        .allied-alloy-products {
+            .box {
+                .box-img {
+                    background-image: url(../assests/Allied-Alloy-Products-blue.webp);
+                }
+            }
+        }
+
+        .brochure-photos {
+            .box {
+                .box-img {
+                    background-image: url(../assests/Brochure\ -\ AAP\ Without\ Photos.webp);
+                }
+            }
+        }
+
+        .company-profile {
+            .box {
+                .box-img {
+                    background-image: url(../assests/Company\ Profile.webp);
+                }
+            }
+        }
+    }
+
+    /* COMPLIANCE */
+    #compliance {
+        .left {
+            img {
+                height: 530px;
+                object-fit: cover;
+            }
+        }
+
+        .right {
+            padding-left: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            .main-head {
+                padding-top: 10px;
+                padding-bottom: 10px;
+            }
+
+            .textdesc {
+                text-align: justify;
+            }
+        }
+    }
+
+    /* FREQUENTLY ASKED QUESTIONS (FAQ) */
+    #frequently-asked-questions {
+        .main-head {
+            padding-bottom: 10px;
+        }
+
+        .faq-container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .faq-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            padding: 0;
+            padding-top: 35px;
+        }
+
+        .faq-item {
+            overflow: hidden;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .faq-item.active {}
+
+        .faq-question {
+            width: 100%;
+            padding: 17px;
+            font-size: 1rem;
+            font-weight: 500;
+            background-color: var(--color-primary);
+            border: none;
+            outline: none;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--white);
+            font-size: 16px;
+            padding-left: 30px;
+            font-weight: 400;
+        }
+
+        .faq-icon {
+            transform: rotate(180deg);
+
+            width: 30px;
+            height: 30px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+            font-size: 21px;
+            color: var(--white);
+            background-color: var(--color-secondary);
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+            color: var(--color-secondary);
+            background-color: var(--white);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            padding: 0 1rem;
+            transition: all 0.3s ease;
+            background-color: rgba(238, 237, 233, 0.5);
+
+            .textdesc {
+                width: 95%;
+            }
+
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+            opacity: 1;
+            padding: 1rem;
+            padding: 20px 30px;
+        }
+
+    }
+
+    /* CTA */
+    #cta {
+        .container {
+            background-image: url(../assests/clients\ cta.webp);
+        }
+    }
+}
+
+
+@media only screen and (max-width: 600px) {
+
+    /* DOCUMENTATION */
+    #resources #documentation {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #resources #documentation .textdesc {
+        width: 100%;
+    }
+
+    #resources #documentation .allied-alloy-products,
+    #resources #documentation .brochure-photos {
+        margin-bottom: 30px;
+    }
+
+    /* COMPLIANCE */
+    section#compliance {
+        padding-left: 15px;
+        padding-right: 15px;
+        text-align: center;
+    }
+
+    #resources #compliance .right .textdesc {
+        text-align: center;
+    }
+
+    #compliance .row {
+        flex-direction: column-reverse;
+    }
+
+    #resources #compliance .right {
+        padding-left: 0px;
+    }
+
+    #resources #compliance .left img {
+        height: auto;
+        margin-top: 30px;
+    }
+
+    /* FREQUENTLY ASKED QUESTIONS (FAQ)  */
+    #frequently-asked-questions {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #resources #frequently-asked-questions .main-head,
+    #resources #frequently-asked-questions .textdesc {
+        text-align: center;
+    }
+
+    #resources #frequently-asked-questions .faq-answer .textdesc {
+        text-align: left;
+    }
+
+    #resources #frequently-asked-questions .faq-item.active .faq-answer {
+        max-height: 400px;
+    }
+
+    #resources #frequently-asked-questions .faq-question {
+        padding: 17px;
+    }
+
+    /* CTA  */
+    #cta .container {
+        margin-top: 60px;
+    }
+}
+
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+
+    /* DOCUMENTATION */
+    #resources #documentation .textdesc {
+        width: 100%;
+    }
+
+    #resources #documentation .allied-alloy-products {
+        padding-right: 10px;
+    }
+
+    #resources #documentation .brochure-photos {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    #resources #documentation .company-profile {
+        padding-left: 10px;
+    }
+
+    #resources #documentation .box .box-img {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    #resources #documentation .box .content {
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    /* COMPLIANCE */
+    #resources #compliance .right {
+        padding-left: 0px;
+        text-align: center;
+    }
+
+    #resources #compliance .right .textdesc {
+        text-align: center;
+    }
+
+    #resources #compliance .left img {
+        height: auto;
+        margin: 0 auto;
+        margin-top: 30px;
+        display: flex;
+        width: 70%;
+    }
+
+    #compliance .row {
+        flex-direction: column-reverse;
+    }
+
+    /* FREQUENTLY ASKED QUESTIONS (FAQ) */
+    #resources #frequently-asked-questions .main-head,
+    #resources #frequently-asked-questions .textdesc {
+        text-align: center;
+    }
+
+    #resources #frequently-asked-questions .faq-answer .textdesc {
+        text-align: left;
+    }
+}

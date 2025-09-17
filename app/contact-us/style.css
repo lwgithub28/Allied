@@ -1,0 +1,132 @@
+#contact-page #common-banner {
+    background-image: url(../assests/contact-banner.webp);
+}
+
+/* CONTACT US TEXT */
+#common-banner-text {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+#common-banner-text .main-head {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+#common-banner-text .top {
+    padding-top: 40px;
+}
+
+#common-banner-text .icon-box {
+    border: 1px solid rgba(0, 43, 109, .2);
+    padding: 40px 30px;
+    height: 250px;
+}
+
+#common-banner-text .icon-box .icon {
+    border: 1px solid var(--color-secondary);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+#common-banner-text .icon-box .icon svg {
+    color: var(--color-secondary);
+    font-size: 20px;
+}
+
+#common-banner-text .icon-box h4 {
+    font-size: 18px;
+    color: var(--color-primary);
+    padding-top: 14px;
+    padding-bottom: 18px;
+    text-transform: capitalize;
+}
+
+#common-banner-text .icon-box ul {
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+#common-banner-text .icon-box ul li {
+    font-size: 16px;
+}
+
+#common-banner-text .icon-box ul li a {
+    color: var(--black);
+    font-size: 15px;
+}
+
+/* MAP */
+#map iframe {
+    height: 400px;
+}
+
+/* CONTACT US */
+#contact-us {
+    padding-top: 100px;
+}
+
+#contact-us .left {
+    background-image: url(../assests/get-in-touch.webp);
+}
+
+/* CONTACT US */
+#contact-us .right {
+    background-color: transparent;
+    border-radius: 0px;
+    padding: inherit;
+    padding-left: 20px;
+}
+
+#contact-us .right .contact-box {
+    background-color: var(--color-primary);
+    border-radius: 30px;
+    padding: 25px 30px;
+}
+
+#contact-page #cta .container {
+    background-image: url(../assests/Create\ Impact.webp);
+}
+
+@media only screen and (max-width: 600px) {
+    #common-banner-text {
+        padding: 60px 15px;
+    }
+
+    #common-banner-text .icon-box {
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    #contact-us {
+        padding-top: 50px;
+    }
+
+    #contact-us .right {
+        padding-left: 0px;
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+    #common-banner-text {
+        padding-bottom: 60px;
+    }
+
+    #common-banner-text .icon-box {
+        margin-bottom: 30px;
+    }
+
+    #contact-us {
+        padding-top: 60px;
+    }
+
+    #contact-us .right {
+        padding-left: 0px;
+    }
+}

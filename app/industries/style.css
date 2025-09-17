@@ -1,0 +1,194 @@
+#industries #common-banner {
+    background-image: url(../assests/Industries-banner.webp);
+}
+
+/* CORE STRENGTHS */
+#core-strengths {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+#core-strengths .main-head {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+#core-strengths .box {
+    border: 1px solid rgba(0, 43, 109, 0.2);
+    padding: 30px 20px;
+    height: 230px;
+}
+
+#core-strengths .box h5 {
+    color: var(--color-primary);
+    font-size: 20px;
+}
+
+#core-strengths .box p {
+    padding-top: 10px;
+    font-size: 15px;
+}
+
+#core-strengths .box .seprater {
+    border: 1px solid red;
+    width: 30%;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#core-strengths .top {
+    padding-top: 60px;
+}
+
+/* ALL INDUSTRIES */
+#all-industries .Petrochemical-and-Oil-Plants,
+#all-industries .PharmaceuticalPlants {
+    padding-right: 30px;
+}
+
+#all-industries .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#all-industries .content .main-head {
+    font-size: 30px;
+    padding-bottom: 15px;
+}
+
+#all-industries .top {
+    padding-top: 120px;
+}
+
+#all-industries .ChemicalProcessPlants {
+    padding-left: 30px;
+}
+
+#all-industries .content .textdesc {
+    line-height: 28px;
+    text-align: justify;
+}
+
+#industries #cta .container {
+    background-image: url(../assests/industries-cta.webp);
+}
+
+#industries #cta .common-btn button:hover {
+    background-color: var(--color-secondary);
+}
+
+@media only screen and (max-width: 600px) {
+
+    /* CORE STRENGTHS */
+    #core-strengths {
+        padding-bottom: 40px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #core-strengths .top {
+        padding-top: 30px;
+    }
+
+    #core-strengths .box {
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    /* ALL INDUSTRIES */
+    #all-industries {
+        padding-left: 15px;
+        padding-right: 15px;
+        text-align: center;
+    }
+
+    #all-industries .content .textdesc {
+        text-align: center;
+    }
+
+    #all-industries img {
+        margin-top: 20px;
+    }
+
+    #all-industries .top {
+        padding-top: 0px;
+    }
+
+    #all-industries .Petrochemical-and-Oil-Plants,
+    #all-industries .PharmaceuticalPlants {
+        padding-right: 0px;
+    }
+
+
+    #all-industries .ChemicalProcessPlants,
+    #all-industries .SugarDistilleries,
+    #all-industries .FoodProcessingPlants,
+    #all-industries .PowerPlants {
+        flex-direction: column-reverse !important;
+    }
+
+    #all-industries .ChemicalProcessPlants,
+    #all-industries .PharmaceuticalPlants,
+    #all-industries .SugarDistilleries,
+    #all-industries .PulpPaperMills,
+    #all-industries .FoodProcessingPlants,
+    #all-industries .WoodProcessingIndustry,
+    #all-industries .PowerPlants {
+        padding-left: 0px;
+        padding-top: 40px;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 50px;
+    }
+
+    #all-industries .PharmaceuticalPlants,
+    #all-industries .PulpPaperMills,
+    #all-industries .WoodProcessingIndustry,
+    #all-industries .Petrochemical-and-Oil-Plants {
+        flex-direction: column-reverse;
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+    #core-strengths {
+        padding-bottom: 0px;
+    }
+
+    #all-industries .top {
+        padding-top: 80px;
+    }
+
+
+    #all-industries .content .textdesc {
+        line-height: 24px;
+    }
+
+    #all-industries .img img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    #all-industries .Petrochemical-and-Oil-Plants,
+    #all-industries .PharmaceuticalPlants {
+        padding-right: 0px;
+    }
+
+    #all-industries .ChemicalProcessPlants {
+        padding-left: 0px;
+    }
+
+    #all-industries .Petrochemical-and-Oil-Plants .content,
+    #all-industries .PharmaceuticalPlants .content,
+    #all-industries .PulpPaperMills .content,
+    #all-industries .WoodProcessingIndustry .content {
+        padding-left: 20px;
+    }
+
+    #all-industries .ChemicalProcessPlants .content,
+    #all-industries .SugarDistilleries .content,
+    #all-industries .FoodProcessingPlants .content,
+    #all-industries .PowerPlants .content {
+        padding-right: 20px;
+    }
+}

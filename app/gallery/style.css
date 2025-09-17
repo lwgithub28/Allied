@@ -1,0 +1,131 @@
+#our-services #common-banner {
+    background-image: url(../assests/gallery-banner.webp);
+}
+
+/* SHOWCASE */
+#showcase {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+#showcase .main-head {
+    padding-top: 8px;
+    padding-bottom: 10px;
+}
+
+#showcase .textdesc {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#showcase .top {
+    padding-top: 40px;
+}
+
+#showcase .top {
+    text-align: left;
+}
+
+#showcase .left {
+    background-color: #F6F6F6;
+    padding: 30px;
+    text-align: left;
+}
+
+#showcase .left .all-categories-list,
+#showcase .left .more-products-list {
+    height: 400px;
+    overflow-y: scroll;
+    scrollbar-color: var(--color-primary) #fff;
+}
+
+#showcase .left .more-products-list {
+    height: 250px;
+}
+
+#showcase .left h5 {
+    color: var(--color-primary);
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+
+#showcase .left ul li {
+    padding-bottom: 10px;
+}
+
+#showcase .left ul li .form-check-input {
+    width: 20px;
+    height: 20px;
+}
+
+#showcase .left ul li label {
+    font-family: var(--font-outfit);
+    font-size: 17px;
+    font-weight: 400;
+    padding-left: 10px;
+}
+
+#showcase .left .form-check-input:checked {
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary)
+}
+
+#showcase .left .form-check-input:focus {
+    box-shadow: none;
+}
+
+#showcase .left .more-products {
+    padding-top: 30px;
+}
+
+#showcase .left ul {
+    padding-left: 0;
+}
+
+#showcase .right {
+    padding-left: 30px;
+}
+
+#showcase .right h5 {
+    padding-bottom: 20px;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+#showcase .right .product-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+#showcase .right .page-link {
+    color: var(--color-primary);
+}
+
+#showcase .right .page-link.previous,
+#showcase .right .page-link.next {
+    width: fit-content !important;
+}
+
+#showcase .right .page-item .page-link {
+    width: 40px;
+    height: 40px;
+}
+#showcase .right .page-item .page-link:focus{
+    box-shadow: none;
+}
+#showcase .right li.page-item.disabled .page-link {
+    color: #444;
+}
+
+#showcase .right .page-item.active .page-link {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--white);
+}
+
+.modal .modal-content .modal-body img {
+    /* width: 80%; */
+}

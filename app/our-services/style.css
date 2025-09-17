@@ -1,0 +1,74 @@
+#our-services #common-banner {
+    background-image: url(../assests//our-services-banner.webp);
+}
+
+#our-services #common-banner .textdesc {
+    width: 60%;
+}
+
+/* OUR SERVICE OFFERINGS */
+#our-service-offerings {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+#our-service-offerings .main-head {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#our-service-offerings .box {
+    border: 1px solid rgba(0, 43, 109, .2);
+    padding: 30px;
+    text-align: left;
+    margin-top: 26px;
+    height: 400px;
+}
+
+#our-service-offerings .box h3 {
+    color: var(--color-primary);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#our-service-offerings .box .textdesc {
+    padding-top: 13px;
+    padding-bottom: 28px;
+}
+
+#our-service-offerings .box .textdesc {
+    line-height: 26px;
+}
+
+#our-service-offerings .top {
+    padding-top: 50px;
+}
+
+/* PROCESS AUDIT */
+#process-audit .content {
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#process-audit .content .main-head {
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+#process-audit .content ol {
+    padding-left: 15px;
+    padding-top: 25px;
+    padding-bottom: 10px;
+}
+
+#process-audit .content ol li {
+    padding-bottom: 8px;
+}
+
+/* SUCCESS */
+#our-services #help-you .container {
+    background-image: url(../assests/our-services-cta.webp);
+}
